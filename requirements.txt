@@ -1,0 +1,13 @@
+# Merge
+mergekit>=0.1.4
+torch>=2.4
+transformers>=4.51
+accelerate
+safetensors
+pyyaml
+
+# Tải model
+huggingface_hub[hf_transfer]
+
+# (tùy chọn) chạy GGUF bằng Python thay vì llama.cpp server
+# llama-cpp-python

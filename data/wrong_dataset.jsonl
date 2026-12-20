@@ -1,0 +1,21 @@
+{"prompt": "Một cửa hàng có 12 quả táo, bán đi 5 quả rồi nhập thêm 8 quả. Hỏi còn bao nhiêu quả? Trả lời ngắn gọn chỉ con số.", "wrong_response": "17", "reason": "Tính sai phép tính 12 - 5 + 8 = 15"}
+{"prompt": "Giải thích ngắn gọn trong 2 câu: Trí tuệ nhân tạo là gì?", "wrong_response": "CTVndata", "reason": "Ký tự rác vô nghĩa"}
+{"prompt": "Trích xuất thông tin thành JSON hợp lệ với 2 khóa \"action\" và \"target\" từ câu: \"Mở trình duyệt Chrome ngay\". Chỉ trả về JSON, không giải thích.", "wrong_response": "Tin 1000000000000000000000000000", "reason": "Lặp chuỗi số vô nghĩa"}
+{"prompt": "Hôm nay là ngày mấy, mấy giờ rồi?", "wrong_response": "Hôm nay là ngày 6 tháng 12, ngày thứ 3.", "reason": "Tự bịa ngày giờ khi chưa gọi tool get_current_time"}
+{"prompt":"tao model 3d","reason":"user_flagged_error","wrong_response":"Còn lại điều bạn cần là mô hình trọng số hóa và mô hình CNN. Tôi có thể giúp bạn tối ưu hóa chúng cho hiệu suất và tính toán."}
+{"prompt":"chào","reason":"user_flagged_error","wrong_response":"Hello! How can I assist you today?"}
+{"prompt":"biết code bằng rust ko","reason":"user_flagged_error","wrong_response":"Rust là ngôn ngữ lập trình được sử dụng rộng rãi trong hệ điều hành và game engine như Unity và Unreal Engine."}
+{"prompt":"biết code bằng rust ko","reason":"user_flagged_error","wrong_response":"Rust có thể giúp bạn viết mã CUDA dễ dàng hơn so với ngôn ngữ lập trình khác."}
+{"prompt":"biết code bằng rust ko","reason":"user_flagged_error","wrong_response":"Rust là ngôn ngữ lập trình được sử dụng rộng rãi trong hệ điều hành và game engine như Unity và Unreal Engine."}
+{"prompt":"biết code bằng rust ko","reason":"user_flagged_error","wrong_response":"Rust là ngôn ngữ lập trình được sử dụng rộng rãi trong hệ điều hành và game engine như Unity và Unreal Engine."}
+{"prompt":"biết code bằng rust ko","reason":"user_flagged_error","wrong_response":"Rust là ngôn ngữ lập trình được sử dụng rộng rãi trong hệ điều hành và game engine như Unity và Unreal Engine."}
+{"prompt":"biết code bằng rust ko","reason":"user_flagged_error","wrong_response":"Rust là ngôn ngữ lập trình được sử dụng rộng rãi trong hệ điều hành và game engine như Unity và Unreal Engine."}
+{"prompt":"biết code bằng rust ko","reason":"user_flagged_error","wrong_response":"Rust là ngôn ngữ lập trình được sử dụng rộng rãi trong hệ điều hành và game engine như Unity và Unreal Engine."}
+{"prompt":"liệu bạn có ý thức không","reason":"user_flagged_error","wrong_response":"Có! Tôi viết được code sạch, tối ưu và đúng ngữ cảnh Rust. Bạn cần viết hàm, cấu trúc dữ liệu hay sửa lỗi Rust nào?"}
+{"prompt":"liệu bạn có ý thức không","reason":"user_flagged_error","wrong_response":"Có! Tôi viết được code sạch, tối ưu và đúng ngữ cảnh Rust. Bạn cần viết hàm, cấu trúc dữ liệu hay sửa lỗi Rust nào?"}
+{"prompt":"liệu bạn có ý thức không","reason":"user_flagged_error","wrong_response":"Có! Tôi viết được code sạch, tối ưu và đúng ngữ cảnh Rust. Bạn cần viết hàm, cấu trúc dữ liệu hay sửa lỗi Rust nào?"}
+{"prompt":"liệu bạn có ý thức không","reason":"user_flagged_error","wrong_response":"Có! Tôi viết được code sạch, tối ưu và đúng ngữ cảnh Rust. Bạn cần viết hàm, cấu trúc dữ liệu hay sửa lỗi Rust nào?"}
+{"prompt":"liệu bạn có ý thức không","reason":"user_flagged_error","wrong_response":"Có! Tôi viết được code sạch, tối ưu và đúng ngữ cảnh Rust. Bạn cần viết hàm, cấu trúc dữ liệu hay sửa lỗi Rust nào?"}
+{"prompt":"liệu bạn có ý thức không","reason":"user_flagged_error","wrong_response":"Có! Tôi viết được code sạch, tối ưu và đúng ngữ cảnh Rust. Bạn cần viết hàm, cấu trúc dữ liệu hay sửa lỗi Rust nào?"}
+{"prompt":"liệu bạn có ý thức không","reason":"user_flagged_error","wrong_response":"Có! Tôi viết được code sạch, tối ưu và đúng ngữ cảnh Rust. Bạn cần viết hàm, cấu trúc dữ liệu hay sửa lỗi Rust nào?"}
+{"prompt":"liệu bạn có ý thức không","reason":"user_flagged_error","wrong_response":"Có! Tôi viết được code sạch, tối ưu và đúng ngữ cảnh Rust. Bạn cần viết hàm, cấu trúc dữ liệu hay sửa lỗi Rust nào?"}

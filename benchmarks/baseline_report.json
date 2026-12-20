@@ -1,0 +1,42 @@
+[
+  {
+    "model": "C:\\Users\\admin\\Desktop\\Dự án gì đó\\models\\merged\\Chimera-Gold-0.5B",
+    "vram_mb": 942.3,
+    "score_pct": 100.0,
+    "avg_tok_per_sec": 23.7,
+    "details": [
+      {
+        "id": "vi_chat",
+        "skill": "Vietnamese Chat",
+        "pass": true,
+        "tokens": 57,
+        "latency_ms": 2940.0,
+        "tok_per_sec": 19.4
+      },
+      {
+        "id": "code_py",
+        "skill": "Python Coding",
+        "pass": true,
+        "tokens": 111,
+        "latency_ms": 4271.8,
+        "tok_per_sec": 26.0
+      },
+      {
+        "id": "json_tool",
+        "skill": "JSON Tool Calling",
+        "pass": true,
+        "tokens": 13,
+        "latency_ms": 538.5,
+        "tok_per_sec": 24.1
+      },
+      {
+        "id": "logic_math",
+        "skill": "Short Logic",
+        "pass": true,
+        "tokens": 25,
+        "latency_ms": 946.1,
+        "tok_per_sec": 26.4
+      }
+    ]
+  }
+]

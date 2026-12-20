@@ -1,0 +1,81 @@
+{
+  "updated_at": "2026-12-16 21:52:27",
+  "cycle_ms": 1.13,
+  "summary": {
+    "golden_count": 22,
+    "wrong_count": 21,
+    "memory_count": 0,
+    "unresolved_gaps": 11
+  },
+  "knowledge_gaps": [
+    {
+      "source": "high_entropy_probe",
+      "prompt": "Giải thích cơ chế đồng thuận Paxos đa nút trong hệ phân tán bất đồng bộ.",
+      "final_entropy": 2.116,
+      "gen_entropy": 2.946,
+      "action_needed": "Cần bổ sung đáp án chuẩn 100% vào golden_dataset.jsonl"
+    },
+    {
+      "source": "high_entropy_probe",
+      "prompt": "Làm thế nào để một hình vuông có 3 cạnh bằng nhau và tổng góc bằng 900 độ trong mặt phẳng Euclid?",
+      "final_entropy": 2.429,
+      "gen_entropy": 1.423,
+      "action_needed": "Cần bổ sung đáp án chuẩn 100% vào golden_dataset.jsonl"
+    },
+    {
+      "source": "high_entropy_probe",
+      "prompt": "Tại sao bầu trời có màu xanh vào ban ngày?",
+      "final_entropy": 1.331,
+      "gen_entropy": 1.736,
+      "action_needed": "Cần bổ sung đáp án chuẩn 100% vào golden_dataset.jsonl"
+    },
+    {
+      "source": "flagged_wrong",
+      "prompt": "Một cửa hàng có 12 quả táo, bán đi 5 quả rồi nhập thêm 8 quả. Hỏi còn bao nhiêu quả? Trả lời ngắn gọn chỉ con số.",
+      "wrong_sample": "17",
+      "action_needed": "Đã đánh dấu sai — cần thêm đáp án đúng để train bù"
+    },
+    {
+      "source": "flagged_wrong",
+      "prompt": "Giải thích ngắn gọn trong 2 câu: Trí tuệ nhân tạo là gì?",
+      "wrong_sample": "CTVndata",
+      "action_needed": "Đã đánh dấu sai — cần thêm đáp án đúng để train bù"
+    },
+    {
+      "source": "flagged_wrong",
+      "prompt": "Trích xuất thông tin thành JSON hợp lệ với 2 khóa \"action\" và \"target\" từ câu: \"Mở trình duyệt Chrome ngay\". Chỉ trả về JSON, không giải thích.",
+      "wrong_sample": "Tin 1000000000000000000000000000",
+      "action_needed": "Đã đánh dấu sai — cần thêm đáp án đúng để train bù"
+    },
+    {
+      "source": "flagged_wrong",
+      "prompt": "Hôm nay là ngày mấy, mấy giờ rồi?",
+      "wrong_sample": "Hôm nay là ngày 6 tháng 12, ngày thứ 3.",
+      "action_needed": "Đã đánh dấu sai — cần thêm đáp án đúng để train bù"
+    },
+    {
+      "source": "flagged_wrong",
+      "prompt": "tao model 3d",
+      "wrong_sample": "Còn lại điều bạn cần là mô hình trọng số hóa và mô hình CNN. Tôi có thể giúp bạn tối ưu hóa chúng ch",
+      "action_needed": "Đã đánh dấu sai — cần thêm đáp án đúng để train bù"
+    },
+    {
+      "source": "flagged_wrong",
+      "prompt": "chào",
+      "wrong_sample": "Hello! How can I assist you today?",
+      "action_needed": "Đã đánh dấu sai — cần thêm đáp án đúng để train bù"
+    },
+    {
+      "source": "flagged_wrong",
+      "prompt": "biết code bằng rust ko",
+      "wrong_sample": "Rust là ngôn ngữ lập trình được sử dụng rộng rãi trong hệ điều hành và game engine như Unity và Unre",
+      "action_needed": "Đã đánh dấu sai — cần thêm đáp án đúng để train bù"
+    },
+    {
+      "source": "flagged_wrong",
+      "prompt": "liệu bạn có ý thức không",
+      "wrong_sample": "Có! Tôi viết được code sạch, tối ưu và đúng ngữ cảnh Rust. Bạn cần viết hàm, cấu trúc dữ liệu hay sử",
+      "action_needed": "Đã đánh dấu sai — cần thêm đáp án đúng để train bù"
+    }
+  ]
+}

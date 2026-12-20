@@ -1,0 +1,45 @@
+# MoE v3: Code + Math + Medical + Odin(tool/agent) + router, top-2/4.
+# Chạy: mergekit-moe configs/moe.yaml output/qwen3-moe-v3 -j 16
+# LƯU Ý: số expert phải là lũy thừa của 2 để llama.cpp chạy được.
+base_model: Qwen/Qwen3-0.6B
+gate_mode: hidden   # router học từ hidden state của base trên prompt mẫu
+dtype: bfloat16
+experts_per_token: 2   # mỗi token bật 2/4 expert
+
+experts:
+  - source_model: suayptalha/Qwen3-0.6B-Code-Expert
+    positive_prompts:
+      - "Viết một hàm Python để sắp xếp danh sách số nguyên"
+      - "Debug đoạn code TypeScript này bị lỗi null pointer"
+      - "Giải thích độ phức tạp thuật toán quy hoạch động"
+      - "Write a SQL query joining orders and customers"
+      - "Sửa lỗi cú pháp trong đoạn code Java sau"
+      - "Tối ưu vòng lặp này để chạy nhanh hơn"
+
+  - source_model: suayptalha/Qwen3-0.6B-Math-Expert
+    positive_prompts:
+      - "Giải phương trình x^2 - 5x + 6 = 0 từng bước"
+      - "Tính tích phân của sin(x) từ 0 đến pi"
+      - "Chứng minh căn 2 là số vô tỉ"
+      - "Một cửa hàng có 12 quả táo, bán 5 rồi nhập 8, còn bao nhiêu?"
+      - "Tính xác suất tung hai đồng xu được hai mặt ngửa"
+      - "Tìm giá trị lớn nhất của hàm số y = -x^2 + 4x"
+
+  - source_model: suayptalha/Qwen3-0.6B-Medical-Expert
+    positive_prompts:
+      - "Triệu chứng đau đầu kéo dài nhiều ngày nên làm gì"
+      - "Cách đọc kết quả xét nghiệm công thức máu"
+      - "Huyết áp 140/90 có nguy hiểm không"
+      - "Chế độ ăn cho người tiểu đường type 2"
+
+  - source_model: models/Wstf-Odin-Forge-0.6B
+    positive_prompts:
+      - "Gọi hàm get_weather với thành phố Hà Nội và trả về JSON"
+      - "Trích xuất thông tin thành JSON với các khóa action và target"
+      - "Bạn có tool search_flights, hãy tìm vé từ Hà Nội đến Đà Nẵng"
+      - "Lập kế hoạch các bước để đặt lịch họp bằng tool calendar"
+      - "Return a valid tool call JSON for sending an email"
+      - "Convert this sentence into a function call: open Chrome"
+
+  # TODO: thêm expert tiếng Việt sau khi fine-tune LoRA VI trên Qwen3-0.6B
+  # (khi đó bỏ bớt 1 expert khác để vẫn giữ số expert là lũy thừa của 2)

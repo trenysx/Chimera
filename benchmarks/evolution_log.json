@@ -1,0 +1,283 @@
+[
+  {
+    "timestamp": "2026-12-16 14:01:21",
+    "passed_law6": false,
+    "train": {
+      "skipped": true
+    },
+    "purify": {
+      "ok": true,
+      "pre_loss": 0.0397,
+      "post_loss": 2.2084,
+      "total_delta_params": 284106860,
+      "pruned_wrong_params": 141042078,
+      "pruned_pct": 49.64,
+      "svd_denoised_layers": 168,
+      "duration_s": 36.06
+    },
+    "benchmark": {
+      "score_pct": 50.0,
+      "avg_tok_per_sec": 16.4,
+      "vram_mb": 966.6,
+      "details": [
+        {
+          "id": "vi_chat",
+          "skill": "Vietnamese Chat",
+          "pass": false,
+          "tokens": 4,
+          "latency_ms": 794.5,
+          "tok_per_sec": 5.0
+        },
+        {
+          "id": "code_py",
+          "skill": "Python Coding",
+          "pass": false,
+          "tokens": 24,
+          "latency_ms": 1156.9,
+          "tok_per_sec": 20.7
+        },
+        {
+          "id": "json_tool",
+          "skill": "JSON Tool Calling",
+          "pass": true,
+          "tokens": 13,
+          "latency_ms": 597.1,
+          "tok_per_sec": 21.8
+        },
+        {
+          "id": "logic_math",
+          "skill": "Short Logic",
+          "pass": true,
+          "tokens": 3,
+          "latency_ms": 139.6,
+          "tok_per_sec": 21.5
+        }
+      ]
+    },
+    "total_cycle_s": 42.45
+  },
+  {
+    "timestamp": "2026-12-16 14:02:45",
+    "passed_law6": true,
+    "train": {
+      "ok": true,
+      "output_dir": "C:\\Users\\admin\\Desktop\\Dự án gì đó\\models\\merged\\Chimera-Gold-0.5B",
+      "samples_used": 10,
+      "epochs": 3,
+      "loss_history": [
+        0.9423,
+        0.4099,
+        0.1844
+      ],
+      "final_loss": 0.1844,
+      "duration_s": 13.78
+    },
+    "purify": {
+      "ok": true,
+      "accepted": true,
+      "pre_loss": 0.1188,
+      "post_loss": 0.0653,
+      "total_delta_params": 276275197,
+      "pruned_wrong_params": 30701572,
+      "pruned_pct": 11.11,
+      "svd_denoised_layers": 168,
+      "duration_s": 35.22
+    },
+    "benchmark": {
+      "score_pct": 100.0,
+      "avg_tok_per_sec": 24.7,
+      "vram_mb": 966.9,
+      "details": [
+        {
+          "id": "vi_chat",
+          "skill": "Vietnamese Chat",
+          "pass": true,
+          "tokens": 57,
+          "latency_ms": 2763.3,
+          "tok_per_sec": 20.6
+        },
+        {
+          "id": "code_py",
+          "skill": "Python Coding",
+          "pass": true,
+          "tokens": 111,
+          "latency_ms": 4141.1,
+          "tok_per_sec": 26.8
+        },
+        {
+          "id": "json_tool",
+          "skill": "JSON Tool Calling",
+          "pass": true,
+          "tokens": 13,
+          "latency_ms": 475.0,
+          "tok_per_sec": 27.4
+        },
+        {
+          "id": "logic_math",
+          "skill": "Short Logic",
+          "pass": true,
+          "tokens": 25,
+          "latency_ms": 944.4,
+          "tok_per_sec": 26.5
+        }
+      ]
+    },
+    "total_cycle_s": 61.01
+  },
+  {
+    "timestamp": "2026-12-16 21:27:53",
+    "passed_law6": false,
+    "harvest": {
+      "ok": true,
+      "added": 12,
+      "total_golden_samples": 22
+    },
+    "train": {
+      "ok": true,
+      "output_dir": "C:\\Users\\admin\\Desktop\\Dự án gì đó\\models\\merged\\Chimera-Gold-0.5B",
+      "samples_used": 22,
+      "epochs": 3,
+      "loss_history": [
+        1.2664,
+        0.7694,
+        0.3309
+      ],
+      "final_loss": 0.3309,
+      "duration_s": 28.87
+    },
+    "purify": {
+      "ok": true,
+      "accepted": true,
+      "pre_loss": 0.1546,
+      "post_loss": 0.1068,
+      "total_delta_params": 301998077,
+      "pruned_wrong_params": 47816723,
+      "pruned_pct": 15.83,
+      "svd_denoised_layers": 168,
+      "duration_s": 38.09
+    },
+    "gguf": {
+      "exported": false,
+      "reason": "failed_law6"
+    },
+    "benchmark": {
+      "score_pct": 75.0,
+      "avg_tok_per_sec": 22.2,
+      "vram_mb": 966.9,
+      "details": [
+        {
+          "id": "vi_chat",
+          "skill": "Vietnamese Chat",
+          "pass": true,
+          "tokens": 96,
+          "latency_ms": 4614.7,
+          "tok_per_sec": 20.8
+        },
+        {
+          "id": "code_py",
+          "skill": "Python Coding",
+          "pass": true,
+          "tokens": 111,
+          "latency_ms": 4966.2,
+          "tok_per_sec": 22.4
+        },
+        {
+          "id": "json_tool",
+          "skill": "JSON Tool Calling",
+          "pass": true,
+          "tokens": 13,
+          "latency_ms": 540.5,
+          "tok_per_sec": 24.1
+        },
+        {
+          "id": "logic_math",
+          "skill": "Short Logic",
+          "pass": false,
+          "tokens": 25,
+          "latency_ms": 897.8,
+          "tok_per_sec": 27.8
+        }
+      ]
+    },
+    "total_cycle_s": 81.82
+  },
+  {
+    "timestamp": "2026-12-16 21:30:08",
+    "passed_law6": true,
+    "harvest": {
+      "ok": true,
+      "added": 0,
+      "total_golden_samples": 22
+    },
+    "train": {
+      "ok": true,
+      "output_dir": "C:\\Users\\admin\\Desktop\\Dự án gì đó\\models\\merged\\Chimera-Gold-0.5B",
+      "samples_used": 22,
+      "epochs": 5,
+      "loss_history": [
+        1.2605,
+        0.744,
+        0.3225,
+        0.1795,
+        0.126
+      ],
+      "final_loss": 0.126,
+      "duration_s": 41.36
+    },
+    "purify": {
+      "ok": true,
+      "accepted": true,
+      "pre_loss": 0.032,
+      "post_loss": 0.0123,
+      "total_delta_params": 310899525,
+      "pruned_wrong_params": 41000448,
+      "pruned_pct": 13.19,
+      "svd_denoised_layers": 168,
+      "duration_s": 35.21
+    },
+    "gguf": {
+      "exported": true,
+      "gguf": "C:\\Users\\admin\\Desktop\\Dự án gì đó\\models\\gguf\\Chimera-Gold-0.5B-Q8_0.gguf"
+    },
+    "benchmark": {
+      "score_pct": 100.0,
+      "avg_tok_per_sec": 25.3,
+      "vram_mb": 966.9,
+      "details": [
+        {
+          "id": "vi_chat",
+          "skill": "Vietnamese Chat",
+          "pass": true,
+          "tokens": 57,
+          "latency_ms": 2566.7,
+          "tok_per_sec": 22.2
+        },
+        {
+          "id": "code_py",
+          "skill": "Python Coding",
+          "pass": true,
+          "tokens": 111,
+          "latency_ms": 4198.3,
+          "tok_per_sec": 26.4
+        },
+        {
+          "id": "json_tool",
+          "skill": "JSON Tool Calling",
+          "pass": true,
+          "tokens": 13,
+          "latency_ms": 468.0,
+          "tok_per_sec": 27.8
+        },
+        {
+          "id": "logic_math",
+          "skill": "Short Logic",
+          "pass": true,
+          "tokens": 25,
+          "latency_ms": 923.3,
+          "tok_per_sec": 27.1
+        }
+      ]
+    },
+    "total_cycle_s": 108.95
+  }
+]

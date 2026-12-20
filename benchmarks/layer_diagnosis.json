@@ -1,0 +1,185 @@
+{
+  "model": "C:\\Users\\admin\\Desktop\\Dự án gì đó\\models\\merged\\Chimera-Gold-0.5B",
+  "num_layers": 24,
+  "duration_s": 11.74,
+  "top_redundant_layers_to_drop": [
+    12,
+    10,
+    11
+  ],
+  "top_noisy_layers_to_purify": [
+    23,
+    21,
+    20
+  ],
+  "layers": [
+    {
+      "layer": 0,
+      "io_cosine_sim": 0.0371,
+      "opposing_delta_pct": 49.93,
+      "near_zero_weight_pct": 0.44,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 1,
+      "io_cosine_sim": 0.8008,
+      "opposing_delta_pct": 49.93,
+      "near_zero_weight_pct": 0.46,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 2,
+      "io_cosine_sim": 0.8711,
+      "opposing_delta_pct": 49.98,
+      "near_zero_weight_pct": 0.46,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 3,
+      "io_cosine_sim": 0.8701,
+      "opposing_delta_pct": 49.98,
+      "near_zero_weight_pct": 0.47,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 4,
+      "io_cosine_sim": 0.8691,
+      "opposing_delta_pct": 49.96,
+      "near_zero_weight_pct": 0.46,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 5,
+      "io_cosine_sim": 0.8855,
+      "opposing_delta_pct": 50.0,
+      "near_zero_weight_pct": 0.47,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 6,
+      "io_cosine_sim": 0.8873,
+      "opposing_delta_pct": 49.95,
+      "near_zero_weight_pct": 0.46,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 7,
+      "io_cosine_sim": 0.889,
+      "opposing_delta_pct": 50.01,
+      "near_zero_weight_pct": 0.46,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 8,
+      "io_cosine_sim": 0.8944,
+      "opposing_delta_pct": 50.0,
+      "near_zero_weight_pct": 0.48,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 9,
+      "io_cosine_sim": 0.9203,
+      "opposing_delta_pct": 49.99,
+      "near_zero_weight_pct": 0.5,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 10,
+      "io_cosine_sim": 0.9282,
+      "opposing_delta_pct": 49.97,
+      "near_zero_weight_pct": 0.5,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 11,
+      "io_cosine_sim": 0.9247,
+      "opposing_delta_pct": 50.05,
+      "near_zero_weight_pct": 0.53,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 12,
+      "io_cosine_sim": 0.9289,
+      "opposing_delta_pct": 50.02,
+      "near_zero_weight_pct": 0.49,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 13,
+      "io_cosine_sim": 0.923,
+      "opposing_delta_pct": 50.01,
+      "near_zero_weight_pct": 0.5,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 14,
+      "io_cosine_sim": 0.8947,
+      "opposing_delta_pct": 50.02,
+      "near_zero_weight_pct": 0.49,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 15,
+      "io_cosine_sim": 0.8903,
+      "opposing_delta_pct": 50.02,
+      "near_zero_weight_pct": 0.49,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 16,
+      "io_cosine_sim": 0.8781,
+      "opposing_delta_pct": 50.03,
+      "near_zero_weight_pct": 0.49,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 17,
+      "io_cosine_sim": 0.8977,
+      "opposing_delta_pct": 50.02,
+      "near_zero_weight_pct": 0.46,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 18,
+      "io_cosine_sim": 0.9197,
+      "opposing_delta_pct": 50.03,
+      "near_zero_weight_pct": 0.44,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 19,
+      "io_cosine_sim": 0.9096,
+      "opposing_delta_pct": 50.04,
+      "near_zero_weight_pct": 0.46,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 20,
+      "io_cosine_sim": 0.8953,
+      "opposing_delta_pct": 50.07,
+      "near_zero_weight_pct": 0.46,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 21,
+      "io_cosine_sim": 0.9237,
+      "opposing_delta_pct": 50.09,
+      "near_zero_weight_pct": 0.44,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 22,
+      "io_cosine_sim": 0.9222,
+      "opposing_delta_pct": 50.04,
+      "near_zero_weight_pct": 0.43,
+      "recommendation": "PRUNE_NOISE"
+    },
+    {
+      "layer": 23,
+      "io_cosine_sim": 0.5066,
+      "opposing_delta_pct": 50.1,
+      "near_zero_weight_pct": 0.46,
+      "recommendation": "PRUNE_NOISE"
+    }
+  ]
+}

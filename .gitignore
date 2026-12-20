@@ -1,0 +1,15 @@
+models/
+output/
+__pycache__/
+*.gguf
+
+# Không commit model, build, binary hay secret
+.env
+*.env
+target/
+bin/
+tools/
+*.exe
+*.dll
+*.so
+*.dylib

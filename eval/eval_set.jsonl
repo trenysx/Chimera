@@ -1,0 +1,10 @@
+{"id": "vi-01", "skill": "vi", "prompt": "Xin chào, giới thiệu ngắn gọn về bạn bằng tiếng Việt.", "check": {"min_words": 20}}
+{"id": "vi-02", "skill": "vi", "prompt": "Tóm tắt đoạn văn sau trong 2 câu: Việt Nam là quốc gia nằm ở Đông Nam Á, có hơn 100 triệu dân và nền kinh tế đang phát triển nhanh.", "check": {"min_words": 15}}
+{"id": "code-01", "skill": "code", "prompt": "Viết hàm Python kiểm tra một số có phải số nguyên tố. Kèm ví dụ sử dụng.", "check": {"contains": ["def "]}}
+{"id": "code-02", "skill": "code", "prompt": "Đoạn code sau lỗi gì? for i in range(10) print(i)", "check": {"any": ["dấu hai chấm", "SyntaxError", "thiếu", "syntax"]}}
+{"id": "math-01", "skill": "math", "prompt": "Giải phương trình x^2 - 5x + 6 = 0 và trình bày các bước.", "check": {"any": ["x = 2", "x=2", "x = 3", "x=3"]}}
+{"id": "math-02", "skill": "math", "prompt": "Một hình chữ nhật có chu vi 30cm, chiều dài hơn chiều rộng 3cm. Tính diện tích.", "check": {"contains": ["54"]}}
+{"id": "tool-01", "skill": "tool", "prompt": "Bạn có tool get_weather(city). Người dùng hỏi: thời tiết Hà Nội hôm nay thế nào? Hãy gọi tool đúng cú pháp JSON.", "check": {"contains": ["get_weather"]}}
+{"id": "tool-02", "skill": "tool", "prompt": "Bạn có tool search_flights(from, to, date). Tìm chuyến bay từ Hà Nội đến Đà Nẵng ngày mai. Trả về JSON gọi tool.", "check": {"contains": ["search_flights"]}}
+{"id": "reason-01", "skill": "reason", "prompt": "Nếu tất cả mèo đều là động vật và một số động vật biết bay, có kết luận được mèo biết bay không? Giải thích ngắn.", "check": {"any": ["không", "Không"]}}
+{"id": "sum-01", "skill": "summary", "prompt": "Viết 3 gạch đầu dòng về lợi ích và hạn chế của model ngôn ngữ dưới 1 tỷ tham số.", "check": {"min_words": 20}}

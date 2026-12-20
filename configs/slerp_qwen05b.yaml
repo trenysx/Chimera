@@ -1,0 +1,16 @@
+slices:
+  - sources:
+      - model: models/raw/Qwen2.5-0.5B-Instruct
+        layer_range: [0, 24]
+      - model: models/raw/Qwen2.5-Coder-0.5B-Instruct
+        layer_range: [0, 24]
+merge_method: slerp
+base_model: models/raw/Qwen2.5-0.5B-Instruct
+parameters:
+  t:
+    - filter: self_attn
+      value: [0.0, 0.4, 0.5, 0.6, 0.2]
+    - filter: mlp
+      value: [0.3, 0.5, 0.65, 0.5, 0.3]
+    - value: 0.45
+dtype: bfloat16

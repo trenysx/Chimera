@@ -1,0 +1,25 @@
+# Merge TIES: base + các expert fine-tune cùng Qwen3-0.6B
+# Chạy: mergekit-yaml configs/ties.yaml output/qwen3-ties --copy-tokenizer
+models:
+  - model: Qwen/Qwen3-0.6B
+
+  - model: suayptalha/Qwen3-0.6B-Code-Expert
+    parameters:
+      weight: 0.6
+      density: 0.6
+
+  - model: suayptalha/Qwen3-0.6B-Math-Expert
+    parameters:
+      weight: 0.6
+      density: 0.6
+
+  - model: suayptalha/Qwen3-0.6B-Medical-Expert
+    parameters:
+      weight: 0.4
+      density: 0.5
+
+merge_method: ties
+base_model: Qwen/Qwen3-0.6B
+parameters:
+  normalize: true
+dtype: bfloat16
